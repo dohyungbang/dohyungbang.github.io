@@ -9,6 +9,7 @@ Publications
 You can also find my articles on my [Google Scholar profile](https://scholar.google.com/citations?user=mX_GvX0AAAAJ&sortby=pubdate).
 
 ## Journal Articles 
+- **Bang, D.** & Jang, S. (2026). From Reviews to Networks: eWOM Social Capital and Its Impact on Restaurant Demand and Demand Resilience, _Tourism Management_ (Forthcoming)
 - **Bang, D.** & Jang, S. (2026). [Platform Endorsements as Drivers of Consumer Behavior: A Quasi-Experimental Study Using Restaurant Review Data](https://www.sciencedirect.com/science/article/pii/S027843192500430X), _International Journal of Hospitality Management_
 - **Bang, D.** & Jang, S. (2025). [Reframing Carrying Capacity: A Visitor-Oriented Approach](https://doi.org/10.1016/j.annals.2025.104022), _Annals of Tourism Research_ 
 - **Bang, D.**, Jang, S., & Kim, E. H. (2025). [The Journey to Capital in Travel-Tech Startups](https://doi.org/10.1016/j.tourman.2025.105251), _Tourism Management_
@@ -18,14 +19,12 @@ You can also find my articles on my [Google Scholar profile](https://scholar.goo
 - **Bang, D.**, Choi, K., & Kim, A. J. (2022). [Does Michelin Effect Exist? An Empirical Study on the Effects of Michelin Stars](https://doi.org/10.1108/IJCHM-08-2021-1025), _International Journal of Contemporary Hospitality Management_
 
 ## Working Papers
-- **Bang, D.** & Jang, S. (2026). From Reviews to Networks: eWOM Social Capital and Its Impact on Restaurant Performance and Resilience
 - Kim, S. & **Bang, D.** (2026). More than a used product: The effect of previous owners’ affection cues on consumer responses to second-hand products
-- **Bang, D.** & Jang, S. (2026). Reviewing for the Audience: Second-Order Beliefs and Strategic Review Production
+- **Bang, D.** (2026). Reviewing for the Audience: Second-Order Beliefs and Strategic Review Production
 - **Bang, D.** (2026). Online Reputation and the Decomposition of Restaurant Demand
 - Xin, K. & **Bang, D.** (2026). Where Does a Ski Destination End? Dynamic Spatial Boundaries of Ski Resort Business Effects
-- **Bang, D.** (2026). Do Hosts Know Their Demand? Revealed Beliefs, Learning, and Pricing in Short-Term Rental Markets
 - **Bang, D.** & Jang, S. (2026). An Anchoring Effect of Housing Fundamentals on Short-term Rental Pricing
-- **Bang, D.**, Jang, S., Tang, C., Sun, J., & Choi, K. (2026). Why Do STR Hosts Deviate from the Optimal Policy?
+- **Bang, D.**, Jang, S., Tang, C., Sun, J., & Choi, K. (2026). Do Hosts Know Their Demand? Revealed Beliefs, Learning, and Pricing in Short-Term Rental Markets
 
 ## Conference Presentations
 - **Bang, D.**, & Jang. S. (2026). The Price of Amateurism: Behavioral Biases and Systematic Underpricing in the Home Sharing Economy, _The 31st Annual Graduate Education and Graduate Student Research Conference in Hospitality and Tourism_, Auburn, AL, USA 
